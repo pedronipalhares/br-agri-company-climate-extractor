@@ -1,0 +1,25 @@
+{
+  "name": "Brazil · Agri company climate",
+  "hosts": [
+    "power.larc.nasa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_agri_company_climate",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_AGRI_COMPANY_CLIMATE_ASSET_MONTHLY.csv",
+          "BR_AGRI_COMPANY_CLIMATE_SEASON_INDICES.csv",
+          "BR_AGRI_COMPANY_CLIMATE_WEIGHTED_DAILY.csv",
+          "BR_AGRI_COMPANY_CLIMATE_ASSET_DAILY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
